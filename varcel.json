@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "http://node.nexxlab.my.id:25026/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "http://node.nexxlab.my.id:25026/web2/$1"
+    }
+  ]
+}
